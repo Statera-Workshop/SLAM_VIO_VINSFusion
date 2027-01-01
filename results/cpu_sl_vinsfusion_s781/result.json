@@ -1,0 +1,36 @@
+{
+  "model": "cpu_sl_vinsfusion_s781",
+  "group": "SLAM",
+  "stage": "S-run",
+  "metric": "trajectory_skill",
+  "value": 0.979463287770133,
+  "baseline": 0.0,
+  "criteria": {
+    "metric_min": 0.9
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2027-01-02 03:52:22",
+  "extra": {
+    "ate_m": 0.07277562716106388,
+    "ate_reference_m": 3.543684419710795,
+    "reference": "still",
+    "path_points": 401,
+    "seconds_per_run": 112.3,
+    "light_reimplementation": true,
+    "data": "simulated",
+    "seed": 781,
+    "gps_fixes": 41,
+    "error_local_layer_aligned_m": 0.03587720059628075,
+    "global_error_after_fusion_m": 0.2908801263018355,
+    "gps_only_error_m": 2.1449897769753665,
+    "ate_imu_only_m": 136.8101838811615,
+    "peak_vram_gb": 0.0,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.062,
+  "end": "2027-01-02 03:56:07"
+}
